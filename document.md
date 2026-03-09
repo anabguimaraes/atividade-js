@@ -1,0 +1,1 @@
+Eu criei uma página em HTML e usei JavaScript para montar a tabela automaticamente. Primeiro usei prompt() para pedir um número ao usuário. Depois usei laços for para criar as linhas e colunas da tabela. Dentro de cada célula coloquei uma estrela (*), então quando a pessoa digita 5, aparece uma tabela 5x5 cheia de estrelas.
